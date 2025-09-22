@@ -1,0 +1,1377 @@
+2025-03-18 17:54:46,961 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-18 18:00:30,432 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 11:36:24,033 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-03-19 11:36:52,090 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 11:41:56,020 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-03-19 11:42:51,167 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-03-19 11:43:21,104 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 11:45:27,512 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-03-19 11:45:48,568 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 11:55:42,517 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-03-19 11:55:53,746 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 11:59:50,878 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-03-19 12:00:11,679 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 12:00:52,062 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-03-19 12:01:26,006 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 12:04:20,339 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-03-19 12:11:49,782 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-03-19 12:12:40,833 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-03-19 12:16:04,416 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-03-19 12:56:00,688 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-03-19 13:00:08,413 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-03-19 13:01:21,050 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-03-19 13:03:46,053 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-03-19 13:10:08,394 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 13:12:20,961 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 13:12:41,345 : ERROR : test_azure_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 13:13:49,143 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 13:15:56,739 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 13:16:09,504 : ERROR : test_azure_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 14:50:59,433 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 14:51:03,905 : ERROR : test_azure_sync_schedule_update_credential_configure_monitoring :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-03-19 14:55:57,301 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 14:57:36,242 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 14:57:41,091 : ERROR : test_azure_sync_schedule_update_credential_configure_monitoring :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-03-19 17:01:32,532 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:02:44,365 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:02:59,054 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:04:57,085 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:05:18,437 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:07:04,257 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:07:25,184 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:09:22,106 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:09:37,984 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=134.0.6998.89)
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B56E5581]
+	(No symbol) [0x00007FF7B56E54EC]
+	(No symbol) [0x00007FF7B56E3C42]
+	(No symbol) [0x00007FF7B56E496F]
+	(No symbol) [0x00007FF7B56FE721]
+	(No symbol) [0x00007FF7B56FF21A]
+	(No symbol) [0x00007FF7B5703A3C]
+	(No symbol) [0x00007FF7B5703B0F]
+	(No symbol) [0x00007FF7B574F1A0]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:10:49,079 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:11:04,126 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:12:14,377 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:12:53,346 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:13:52,655 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:14:09,041 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:15:11,362 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:15:40,714 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:19:59,421 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:20:14,018 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:22:29,145 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:22:53,994 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:24:12,335 : INFO : test_gcp_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-03-19 17:24:34,279 : ERROR : test_gcp_sync_schedule_update_credential_configure_monitoring :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 17:27:59,893 : INFO : test_add_billing_and_sustainability : Test Case Executed started
+2025-03-19 17:32:39,798 : INFO : test_add_billing_and_sustainability : Test Case Executed started
+2025-03-19 20:12:38,313 : INFO : test_oci_sync_and_history : Test Case Executed started
+2025-03-19 20:13:20,050 : INFO : test_oci_sync_and_history : Test Case Executed started
+2025-03-19 20:13:35,585 : ERROR : test_oci_sync_and_history :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.89); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7B58FFE45+26629]
+	(No symbol) [0x00007FF7B5866010]
+	(No symbol) [0x00007FF7B56F931A]
+	(No symbol) [0x00007FF7B574F8E7]
+	(No symbol) [0x00007FF7B574FB1C]
+	(No symbol) [0x00007FF7B57A34A7]
+	(No symbol) [0x00007FF7B5777AEF]
+	(No symbol) [0x00007FF7B57A0169]
+	(No symbol) [0x00007FF7B5777883]
+	(No symbol) [0x00007FF7B5740550]
+	(No symbol) [0x00007FF7B5741803]
+	GetHandleVerifier [0x00007FF7B5C572BD+3529853]
+	GetHandleVerifier [0x00007FF7B5C6DA22+3621858]
+	GetHandleVerifier [0x00007FF7B5C624D3+3575443]
+	GetHandleVerifier [0x00007FF7B59CB77A+860474]
+	(No symbol) [0x00007FF7B587088F]
+	(No symbol) [0x00007FF7B586CBC4]
+	(No symbol) [0x00007FF7B586CD66]
+	(No symbol) [0x00007FF7B585C2C9]
+	BaseThreadInitThunk [0x00007FFBD58DE8D7+23]
+	RtlUserThreadStart [0x00007FFBD743BF6C+44]
+
+2025-03-19 20:20:24,549 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 20:21:20,412 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 20:22:30,769 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 20:24:40,833 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 20:26:11,815 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 20:33:19,449 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 20:35:12,600 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 20:36:02,714 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-19 20:37:02,164 : INFO : test_add_dc : Test execution started...
+2025-03-19 20:38:12,804 : INFO : test_add_dc : Test execution started...
+2025-03-19 20:38:59,653 : INFO : test_add_cabinet_and_manage_panel : Test execution started..
+2025-03-19 20:39:07,186 : INFO : test_add_cabinet_and_manage_panel : Cabinet Created successfully
+2025-03-19 20:39:18,648 : INFO : test_add_cabinet_and_manage_panel : Cabinet by search keyword is fetching succesfully
+2025-03-19 20:39:52,518 : INFO : test_create_support_ticket_for_cabinet : Test execution started..
+2025-03-20 12:20:16,858 : INFO : test_add_pdu : Test execution started..
+2025-03-20 12:22:54,005 : INFO : test_add_alert_notification_and_search_keyword : Test execution started..
+2025-03-20 12:28:51,800 : INFO : test_add_alert_notification_and_search_keyword : Test execution started..
+2025-03-20 12:42:29,612 : INFO : test_integration_page_validation : Test execution started...
+2025-03-20 14:15:54,625 : INFO : test_integrate_esxi_cloud : Test execution started...
+2025-03-20 14:24:53,891 : INFO : test_integrate_esxi_cloud : Test execution started...
+2025-03-20 14:45:32,528 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 14:47:05,251 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 14:47:57,757 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 14:49:53,015 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 14:58:06,124 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 15:22:56,086 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 15:25:33,655 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 15:28:25,841 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 16:07:04,887 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 17:04:04,706 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 17:59:24,089 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 18:01:57,196 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 18:06:06,886 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 18:08:16,559 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 18:10:14,920 : INFO : test_esxi_view_details : Test execution started...
+2025-03-20 18:20:28,501 : INFO : test_integrate_vcloud_director : Test execution started...
+2025-03-20 18:27:37,127 : INFO : test_integrate_vcloud_director : Test execution started...
+2025-03-20 18:29:03,483 : INFO : test_verify_vcloud_director_view_details : Test execution started...
+2025-03-21 12:24:08,866 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 13:22:14,234 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 14:23:57,611 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 14:29:24,151 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 14:32:08,968 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 14:45:29,155 : INFO : test_vmware_vcentre_view_details : Test execution started...
+2025-03-21 14:48:07,155 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 14:49:34,096 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 19:34:32,957 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 19:44:19,628 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 19:45:36,597 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 19:50:01,774 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 19:55:49,996 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:31:24,802 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:33:13,356 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:39:35,872 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:43:25,975 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:47:14,728 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:48:03,761 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:49:30,579 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:51:12,111 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:55:33,677 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 20:58:19,071 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 21:04:11,650 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 21:05:43,336 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 21:09:05,608 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 21:11:59,407 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 21:12:48,565 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 21:14:05,218 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 21:15:34,894 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-21 21:16:58,835 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 13:45:19,453 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 13:47:38,254 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 13:49:51,974 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 13:51:30,005 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 13:52:56,496 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 14:01:22,653 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 14:03:47,163 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 14:04:56,378 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-23 14:08:41,246 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-24 16:00:57,219 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-24 16:04:29,394 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-24 16:10:31,361 : INFO : test_vmware_vcentre_view_details : Test execution started...
+2025-03-24 16:15:33,773 : INFO : test_integrate_vmware_vcentre : Test execution started...
+2025-03-24 16:23:53,175 : INFO : test_vmware_vcentre_view_details : Test execution started...
+2025-03-24 16:26:21,148 : INFO : test_united_private_cloud_vcentre : Test execution started...
+2025-03-24 16:29:07,074 : INFO : test_united_private_cloud_vcentre : Test execution started...
+2025-03-24 16:48:08,250 : INFO : test_united_private_cloud_vcentre : Test execution started...
+2025-03-24 16:50:28,146 : INFO : test_united_private_cloud_vcentre : Test execution started...
+2025-03-24 16:51:43,801 : INFO : test_united_private_cloud_vcentre : Test execution started...
+2025-03-24 16:53:37,370 : INFO : test_united_private_cloud_vcentre : Test execution started...
+2025-03-24 16:54:28,423 : INFO : test_united_private_cloud_view_details : Test execution started...
+2025-03-24 17:24:15,791 : INFO : test_united_private_cloud_view_details : Test execution started...
+2025-03-24 17:25:04,868 : INFO : test_united_private_cloud_view_details : Test execution started...
+2025-03-24 17:28:10,699 : INFO : test_united_private_cloud_view_details : Test execution started...
+2025-03-24 17:29:14,569 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 17:31:19,358 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 17:33:45,577 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 20:28:31,017 : INFO : test_united_private_cloud_view_details : Test execution started...
+2025-03-24 20:32:25,902 : INFO : test_united_private_cloud_view_details : Test execution started...
+2025-03-24 20:33:13,295 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 20:34:42,481 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 20:36:53,272 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:00:56,552 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:02:54,201 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:05:52,681 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:06:52,319 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:08:26,982 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:10:25,010 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:11:54,687 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:13:29,883 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:15:06,929 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:17:09,370 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:18:05,100 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:21:12,459 : INFO : test_integrate_azure_account : Test execution started...
+2025-03-24 21:25:39,088 : INFO : test_integrate_azure_ad_flow : Test execution started...
+2025-03-24 21:27:24,827 : INFO : test_integrate_azure_ad_flow : Test execution started...
+2025-03-24 21:28:42,179 : INFO : test_integrate_azure_ad_flow : Test execution started...
+2025-03-24 21:30:08,367 : INFO : test_integrate_aws_account : Test execution started...
+2025-03-24 21:32:19,489 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:34:59,670 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:35:21,188 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-03-24 21:38:16,169 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:39:32,703 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:41:25,328 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:41:50,652 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-03-24 21:44:16,337 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:44:25,537 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-03-24 21:46:18,336 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:46:44,334 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-03-24 21:48:38,272 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:48:56,171 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.118); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF60DC24C25+3179557]
+	(No symbol) [0x00007FF60D8888A0]
+	(No symbol) [0x00007FF60D7191CA]
+	(No symbol) [0x00007FF60D76FA67]
+	(No symbol) [0x00007FF60D76FC9C]
+	(No symbol) [0x00007FF60D7C3627]
+	(No symbol) [0x00007FF60D797C6F]
+	(No symbol) [0x00007FF60D7C02F3]
+	(No symbol) [0x00007FF60D797A03]
+	(No symbol) [0x00007FF60D7606D0]
+	(No symbol) [0x00007FF60D761983]
+	GetHandleVerifier [0x00007FF60DC867CD+3579853]
+	GetHandleVerifier [0x00007FF60DC9D1D2+3672530]
+	GetHandleVerifier [0x00007FF60DC92153+3627347]
+	GetHandleVerifier [0x00007FF60D9F092A+868650]
+	(No symbol) [0x00007FF60D892FFF]
+	(No symbol) [0x00007FF60D88F4A4]
+	(No symbol) [0x00007FF60D88F646]
+	(No symbol) [0x00007FF60D87EAA9]
+	BaseThreadInitThunk [0x00007FFADCB4E8D7+23]
+	RtlUserThreadStart [0x00007FFADE55BF6C+44]
+
+2025-03-24 21:50:56,901 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:51:32,234 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:52:09,621 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.118); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF60DC24C25+3179557]
+	(No symbol) [0x00007FF60D8888A0]
+	(No symbol) [0x00007FF60D7191CA]
+	(No symbol) [0x00007FF60D76FA67]
+	(No symbol) [0x00007FF60D76FC9C]
+	(No symbol) [0x00007FF60D7C3627]
+	(No symbol) [0x00007FF60D797C6F]
+	(No symbol) [0x00007FF60D7C02F3]
+	(No symbol) [0x00007FF60D797A03]
+	(No symbol) [0x00007FF60D7606D0]
+	(No symbol) [0x00007FF60D761983]
+	GetHandleVerifier [0x00007FF60DC867CD+3579853]
+	GetHandleVerifier [0x00007FF60DC9D1D2+3672530]
+	GetHandleVerifier [0x00007FF60DC92153+3627347]
+	GetHandleVerifier [0x00007FF60D9F092A+868650]
+	(No symbol) [0x00007FF60D892FFF]
+	(No symbol) [0x00007FF60D88F4A4]
+	(No symbol) [0x00007FF60D88F646]
+	(No symbol) [0x00007FF60D87EAA9]
+	BaseThreadInitThunk [0x00007FFADCB4E8D7+23]
+	RtlUserThreadStart [0x00007FFADE55BF6C+44]
+
+2025-03-24 21:55:02,845 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:56:30,932 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 21:56:44,718 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.118); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF60DC24C25+3179557]
+	(No symbol) [0x00007FF60D8888A0]
+	(No symbol) [0x00007FF60D7191CA]
+	(No symbol) [0x00007FF60D76FA67]
+	(No symbol) [0x00007FF60D76FC9C]
+	(No symbol) [0x00007FF60D7C3627]
+	(No symbol) [0x00007FF60D797C6F]
+	(No symbol) [0x00007FF60D7C02F3]
+	(No symbol) [0x00007FF60D797A03]
+	(No symbol) [0x00007FF60D7606D0]
+	(No symbol) [0x00007FF60D761983]
+	GetHandleVerifier [0x00007FF60DC867CD+3579853]
+	GetHandleVerifier [0x00007FF60DC9D1D2+3672530]
+	GetHandleVerifier [0x00007FF60DC92153+3627347]
+	GetHandleVerifier [0x00007FF60D9F092A+868650]
+	(No symbol) [0x00007FF60D892FFF]
+	(No symbol) [0x00007FF60D88F4A4]
+	(No symbol) [0x00007FF60D88F646]
+	(No symbol) [0x00007FF60D87EAA9]
+	BaseThreadInitThunk [0x00007FFADCB4E8D7+23]
+	RtlUserThreadStart [0x00007FFADE55BF6C+44]
+
+2025-03-24 21:58:34,005 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 22:14:41,903 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 22:15:54,148 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-24 22:17:23,614 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-25 11:27:27,567 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-25 11:52:25,143 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-25 11:54:40,506 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-25 11:58:47,023 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-25 11:59:03,148 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.119); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7EA1E4C25+3179557]
+	(No symbol) [0x00007FF7E9E488A0]
+	(No symbol) [0x00007FF7E9CD91CA]
+	(No symbol) [0x00007FF7E9D2FA67]
+	(No symbol) [0x00007FF7E9D2FC9C]
+	(No symbol) [0x00007FF7E9D83627]
+	(No symbol) [0x00007FF7E9D57C6F]
+	(No symbol) [0x00007FF7E9D802F3]
+	(No symbol) [0x00007FF7E9D57A03]
+	(No symbol) [0x00007FF7E9D206D0]
+	(No symbol) [0x00007FF7E9D21983]
+	GetHandleVerifier [0x00007FF7EA2467CD+3579853]
+	GetHandleVerifier [0x00007FF7EA25D1D2+3672530]
+	GetHandleVerifier [0x00007FF7EA252153+3627347]
+	GetHandleVerifier [0x00007FF7E9FB092A+868650]
+	(No symbol) [0x00007FF7E9E52FFF]
+	(No symbol) [0x00007FF7E9E4F4A4]
+	(No symbol) [0x00007FF7E9E4F646]
+	(No symbol) [0x00007FF7E9E3EAA9]
+	BaseThreadInitThunk [0x00007FFCF544E8D7+23]
+	RtlUserThreadStart [0x00007FFCF63FBF6C+44]
+
+2025-03-25 12:00:07,790 : INFO : test_integrate_aws_account : Test execution started...
+2025-03-25 12:40:56,584 : INFO : test_integrate_aws_account : Test execution started...
+2025-03-25 12:41:49,521 : INFO : test_integrate_aws_account : Test execution started...
+2025-03-25 12:46:40,679 : INFO : test_integrate_aws_account : Test execution started...
+2025-03-25 12:49:46,201 : INFO : test_integrate_aws_account : Test execution started...
+2025-03-25 14:57:21,578 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:02:37,542 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:03:51,598 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:04:55,874 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:05:57,370 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:09:04,137 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:10:41,790 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:12:31,661 : INFO : test_sync_now_schedule_history_change_api_edit_delete : Test execution started...
+2025-03-25 15:12:38,219 : ERROR : test_sync_now_schedule_history_change_api_edit_delete :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-03-25 15:14:32,074 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:17:43,058 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:22:30,993 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:24:37,457 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:27:29,215 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:29:44,814 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:42:45,450 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:49:50,004 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-25 15:50:12,234 : ERROR : test_sync_now_and_schedule_history :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.119); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7EA1E4C25+3179557]
+	(No symbol) [0x00007FF7E9E488A0]
+	(No symbol) [0x00007FF7E9CD91CA]
+	(No symbol) [0x00007FF7E9D2FA67]
+	(No symbol) [0x00007FF7E9D2FC9C]
+	(No symbol) [0x00007FF7E9D83627]
+	(No symbol) [0x00007FF7E9D57C6F]
+	(No symbol) [0x00007FF7E9D802F3]
+	(No symbol) [0x00007FF7E9D57A03]
+	(No symbol) [0x00007FF7E9D206D0]
+	(No symbol) [0x00007FF7E9D21983]
+	GetHandleVerifier [0x00007FF7EA2467CD+3579853]
+	GetHandleVerifier [0x00007FF7EA25D1D2+3672530]
+	GetHandleVerifier [0x00007FF7EA252153+3627347]
+	GetHandleVerifier [0x00007FF7E9FB092A+868650]
+	(No symbol) [0x00007FF7E9E52FFF]
+	(No symbol) [0x00007FF7E9E4F4A4]
+	(No symbol) [0x00007FF7E9E4F646]
+	(No symbol) [0x00007FF7E9E3EAA9]
+	BaseThreadInitThunk [0x00007FFCF544E8D7+23]
+	RtlUserThreadStart [0x00007FFCF63FBF6C+44]
+
+2025-03-25 16:31:00,827 : INFO : test_sync_now_and_schedule_history : Test execution started...
+2025-03-28 00:15:10,428 : INFO : test_datacentre_page_validation : Test execution started...
+2025-03-28 11:15:53,727 : INFO : test_add_dc : Test execution started...
+2025-03-28 11:16:43,298 : INFO : test_add_cabinet_and_manage_panel : Test execution started..
+2025-03-28 11:16:48,636 : INFO : test_add_cabinet_and_manage_panel : Cabinet Created successfully
+2025-03-28 11:17:02,856 : INFO : test_add_cabinet_and_manage_panel : Cabinet by search keyword is fetching succesfully
+2025-03-28 11:19:53,985 : INFO : test_add_pdu : Test execution started..
+2025-03-28 11:21:16,205 : INFO : test_add_alert_notification_and_search_keyword : Test execution started..
+2025-03-28 11:22:13,216 : INFO : test_create_support_ticket_for_pdu : Test execution started..
+2025-03-28 11:24:17,975 : INFO : test_create_support_ticket_for_pdu : Test execution started..
+2025-03-28 11:24:55,520 : INFO : test_create_support_ticket_for_pdu : Test execution started..
+2025-03-28 11:26:02,419 : INFO : test_create_support_ticket_for_pdu : Test execution started..
+2025-03-28 11:27:11,828 : INFO : test_activate_monitoring : Test execution started..
+2025-03-28 11:27:31,077 : ERROR : test_activate_monitoring : An error occurred: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='snmp_community']"}
+  (Session info: chrome=134.0.6998.166); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7176E4C25+3179557]
+	(No symbol) [0x00007FF7173488A0]
+	(No symbol) [0x00007FF7171D91CA]
+	(No symbol) [0x00007FF71722FA67]
+	(No symbol) [0x00007FF71722FC9C]
+	(No symbol) [0x00007FF717283627]
+	(No symbol) [0x00007FF717257C6F]
+	(No symbol) [0x00007FF7172802F3]
+	(No symbol) [0x00007FF717257A03]
+	(No symbol) [0x00007FF7172206D0]
+	(No symbol) [0x00007FF717221983]
+	GetHandleVerifier [0x00007FF7177467CD+3579853]
+	GetHandleVerifier [0x00007FF71775D1D2+3672530]
+	GetHandleVerifier [0x00007FF717752153+3627347]
+	GetHandleVerifier [0x00007FF7174B092A+868650]
+	(No symbol) [0x00007FF717352FFF]
+	(No symbol) [0x00007FF71734F4A4]
+	(No symbol) [0x00007FF71734F646]
+	(No symbol) [0x00007FF71733EAA9]
+	BaseThreadInitThunk [0x00007FFC3193E8D7+23]
+	RtlUserThreadStart [0x00007FFC32D5BF6C+44]
+
+2025-03-28 11:27:31,077 : INFO : test_activate_monitoring : Test execution finished.
+2025-03-28 11:28:30,914 : INFO : test_activate_monitoring : Test execution started..
+2025-03-28 11:28:55,662 : INFO : test_activate_monitoring : Test execution finished.
+2025-03-28 11:29:44,722 : INFO : test_activate_monitoring : Test execution started..
+2025-03-28 11:30:02,518 : ERROR : test_activate_monitoring : An error occurred: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='snmp_community']"}
+  (Session info: chrome=134.0.6998.166); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF7176E4C25+3179557]
+	(No symbol) [0x00007FF7173488A0]
+	(No symbol) [0x00007FF7171D91CA]
+	(No symbol) [0x00007FF71722FA67]
+	(No symbol) [0x00007FF71722FC9C]
+	(No symbol) [0x00007FF717283627]
+	(No symbol) [0x00007FF717257C6F]
+	(No symbol) [0x00007FF7172802F3]
+	(No symbol) [0x00007FF717257A03]
+	(No symbol) [0x00007FF7172206D0]
+	(No symbol) [0x00007FF717221983]
+	GetHandleVerifier [0x00007FF7177467CD+3579853]
+	GetHandleVerifier [0x00007FF71775D1D2+3672530]
+	GetHandleVerifier [0x00007FF717752153+3627347]
+	GetHandleVerifier [0x00007FF7174B092A+868650]
+	(No symbol) [0x00007FF717352FFF]
+	(No symbol) [0x00007FF71734F4A4]
+	(No symbol) [0x00007FF71734F646]
+	(No symbol) [0x00007FF71733EAA9]
+	BaseThreadInitThunk [0x00007FFC3193E8D7+23]
+	RtlUserThreadStart [0x00007FFC32D5BF6C+44]
+
+2025-03-28 11:30:02,518 : INFO : test_activate_monitoring : Test execution finished.
+2025-03-28 11:34:35,981 : INFO : test_edit_delete_pdu : Test execution started..
+2025-03-28 11:36:12,763 : INFO : test_edit_delete_pdu : Test execution started..
+2025-03-28 11:36:52,104 : INFO : test_edit_delete_cabinet_and_data_centre : Test execution started..
+2025-03-28 11:38:37,848 : INFO : test_edit_delete_cabinet_and_data_centre : Test execution started..
+2025-04-07 15:31:00,542 : INFO : test_datacentre_page_validation : Test execution started...
+2025-04-07 20:44:11,482 : INFO : test_datacentre_page_validation : Test execution started...
+2025-04-08 15:17:58,115 : INFO : test_datacentre_page_validation : Test execution started...
+2025-04-08 15:18:48,450 : INFO : test_add_dc : Test execution started...
+2025-04-08 15:24:40,355 : INFO : test_add_dc : Test execution started...
+2025-04-08 15:44:04,213 : INFO : test_datacentre_page_validation : Test execution started...
+2025-04-08 15:45:25,831 : INFO : test_add_dc : Test execution started...
+2025-04-08 15:46:50,025 : INFO : test_add_dc : Test execution started...
+2025-04-08 15:47:50,514 : INFO : test_add_dc : Test execution started...
+2025-04-08 15:49:16,521 : INFO : test_add_cabinet_and_manage_panel : Test execution started..
+2025-04-08 15:49:47,626 : INFO : test_add_cabinet_and_manage_panel : Cabinet Created successfully
+2025-04-08 15:49:59,648 : INFO : test_add_cabinet_and_manage_panel : Cabinet by search keyword is fetching succesfully
+2025-04-08 15:59:52,164 : INFO : test_create_support_ticket_for_cabinet : Test execution started..
+2025-04-08 16:00:39,971 : INFO : test_create_support_ticket_for_cabinet : Test execution started..
+2025-04-08 16:01:58,721 : INFO : test_add_pdu : Test execution started..
+2025-04-08 16:02:37,446 : INFO : test_add_pdu : Test execution started..
+2025-04-08 16:06:11,838 : INFO : test_add_alert_notification_and_search_keyword : Test execution started..
+2025-04-08 16:07:21,103 : INFO : test_create_support_ticket_for_pdu : Test execution started..
+2025-04-08 16:08:20,202 : INFO : test_activate_monitoring : Test execution started..
+2025-04-08 16:08:47,596 : ERROR : test_activate_monitoring : An error occurred: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id='snmp_community']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 16:08:47,596 : INFO : test_activate_monitoring : Test execution finished.
+2025-04-08 16:09:30,942 : INFO : test_activate_monitoring : Test execution started..
+2025-04-08 16:09:48,051 : INFO : test_activate_monitoring : Test execution completed successfully.
+2025-04-08 16:09:48,051 : INFO : test_activate_monitoring : Test execution finished.
+2025-04-08 16:10:25,710 : INFO : test_edit_delete_pdu : Test execution started..
+2025-04-08 16:11:49,740 : INFO : test_edit_delete_pdu : Test execution started..
+2025-04-08 16:12:45,486 : INFO : test_edit_delete_pdu : Test execution started..
+2025-04-08 16:14:18,745 : INFO : test_edit_delete_cabinet_and_data_centre : Test execution started..
+2025-04-08 16:15:18,558 : INFO : test_edit_delete_cabinet_and_data_centre : Test execution started..
+2025-04-08 16:16:29,181 : INFO : test_edit_delete_cabinet_and_data_centre : Test execution started..
+2025-04-08 16:17:32,998 : INFO : test_edit_delete_cabinet_and_data_centre : Test execution started..
+2025-04-08 16:18:07,083 : INFO : test_edit_delete_cabinet_and_data_centre : Test execution started..
+2025-04-08 16:20:18,987 : INFO : test_add_vcloud_private_cloud : Test execution started..
+2025-04-08 16:20:51,692 : INFO : test_add_vcloud_private_cloud : Test execution started..
+2025-04-08 16:21:46,415 : INFO : test_add_vcloud_private_cloud : Test execution started..
+2025-04-08 16:23:37,770 : INFO : test_add_vcloud_private_cloud : Test execution started..
+2025-04-08 16:24:59,488 : INFO : test_add_vcloud_private_cloud : Test execution started..
+2025-04-08 16:26:20,260 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 16:29:00,569 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-08 16:30:12,769 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-08 16:30:58,315 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-08 16:32:26,634 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-08 16:33:45,805 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-08 16:35:21,480 : INFO : test_vcentre_all_pages : Test execution started..
+2025-04-08 16:36:03,785 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 16:38:22,163 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 16:39:30,928 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 16:41:50,232 : INFO : test_create_custom_vm : Test execution started..
+2025-04-08 16:43:23,348 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-08 16:44:16,439 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-08 16:45:28,436 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-08 16:46:50,655 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-08 16:47:44,078 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-08 16:49:35,274 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-08 16:50:16,818 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-08 16:51:50,022 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-08 16:52:33,906 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 16:53:06,614 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 16:54:05,659 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 16:54:51,387 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 16:56:45,368 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 16:57:14,133 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 16:58:47,389 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 16:59:47,761 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 17:00:14,496 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 17:01:27,296 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-08 17:02:44,540 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-08 17:03:48,424 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-08 17:04:47,273 : INFO : test_vcenter_all_pages : Test execution started..
+2025-04-08 17:05:01,265 : ERROR : test_vcenter_all_pages : Cloud not found
+2025-04-08 17:06:20,649 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 17:08:41,678 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 17:11:38,352 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 17:13:27,642 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 17:14:16,337 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 17:15:40,338 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 17:16:56,163 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 17:18:21,198 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 17:19:27,645 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-08 18:52:16,546 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 18:52:28,144 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 18:53:36,166 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 18:55:22,032 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 18:55:45,705 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 18:59:16,548 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 18:59:27,927 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 19:00:16,342 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 19:00:27,678 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 19:01:44,215 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 19:01:55,658 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 19:02:54,176 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 19:03:21,175 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 19:04:54,066 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 19:05:16,622 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 19:09:23,506 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 19:09:44,560 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 19:10:31,142 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 19:12:01,508 : INFO : test_sync_now_schedule_history_change_api_key_support_ticket : Test Case Executed started
+2025-04-08 19:12:20,923 : ERROR : test_sync_now_schedule_history_change_api_key_support_ticket :  An error occured: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//td[normalize-space()='SUCCESS']"}
+  (Session info: chrome=134.0.6998.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF6291F4C25+3179557]
+	(No symbol) [0x00007FF628E588A0]
+	(No symbol) [0x00007FF628CE91CA]
+	(No symbol) [0x00007FF628D3FA67]
+	(No symbol) [0x00007FF628D3FC9C]
+	(No symbol) [0x00007FF628D93627]
+	(No symbol) [0x00007FF628D67C6F]
+	(No symbol) [0x00007FF628D902F3]
+	(No symbol) [0x00007FF628D67A03]
+	(No symbol) [0x00007FF628D306D0]
+	(No symbol) [0x00007FF628D31983]
+	GetHandleVerifier [0x00007FF6292567CD+3579853]
+	GetHandleVerifier [0x00007FF62926D1D2+3672530]
+	GetHandleVerifier [0x00007FF629262153+3627347]
+	GetHandleVerifier [0x00007FF628FC092A+868650]
+	(No symbol) [0x00007FF628E62FFF]
+	(No symbol) [0x00007FF628E5F4A4]
+	(No symbol) [0x00007FF628E5F646]
+	(No symbol) [0x00007FF628E4EAA9]
+	BaseThreadInitThunk [0x00007FFF9C03E8D7+23]
+	RtlUserThreadStart [0x00007FFF9C97BF6C+44]
+
+2025-04-08 19:13:32,196 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-04-08 19:14:44,388 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-04-08 19:16:49,155 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-04-08 19:17:50,434 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-04-08 19:18:45,038 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-04-08 19:20:00,698 : INFO : test_create_aws_support_ticket : Test Case Executed started
+2025-04-08 19:20:51,747 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-04-08 19:22:38,352 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-04-08 19:23:48,421 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-04-08 19:25:26,789 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-04-08 19:27:00,088 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-04-08 19:27:53,426 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-04-08 19:29:08,421 : INFO : test_aws_resources_list_page : Test Case Executed started
+2025-04-08 19:31:23,191 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-04-08 19:31:50,595 : ERROR : test_azure_sync_schedule_update_credential_configure_monitoring :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-04-08 19:34:05,219 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-04-08 19:35:16,971 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-04-08 19:35:21,326 : ERROR : test_azure_sync_schedule_update_credential_configure_monitoring :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-04-08 19:36:58,603 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-04-08 19:37:49,688 : INFO : test_azure_sync_schedule_update_credential_configure_monitoring : Test Case Executed started
+2025-04-08 19:37:54,197 : ERROR : test_azure_sync_schedule_update_credential_configure_monitoring :  An error occured: 'NoneType' object has no attribute 'is_displayed'
+2025-04-08 19:39:03,851 : INFO : test_create_azure_ticket : Test Case Executed started
+2025-04-08 19:40:15,028 : INFO : test_azure_resource_list : Test Case Executed started
+2025-04-09 20:28:26,476 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:29:14,158 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:32:21,574 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:34:10,489 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:36:07,139 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:38:58,431 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:40:51,268 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:42:37,811 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:45:36,128 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:48:39,652 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:54:27,014 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:55:33,677 : INFO : test_add_vcloud_private_cloud_cloud_page : Test execution started..
+2025-04-09 20:56:36,779 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-09 20:58:41,015 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-09 21:01:07,161 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-09 21:02:46,293 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-09 21:09:20,621 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-09 21:10:41,331 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-09 21:11:55,927 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-09 21:14:28,524 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 06:47:00,449 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 06:49:24,945 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 06:52:55,828 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 06:54:06,262 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 07:00:07,064 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 07:03:22,100 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 07:05:56,337 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 07:10:42,039 : INFO : test_esxi_private_cloud : Test execution started..
+2025-04-10 07:11:52,207 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-10 07:13:56,852 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-10 07:15:04,893 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-10 07:17:18,842 : INFO : test_custom_private_cloud : Test execution started..
+2025-04-10 07:20:52,639 : INFO : test_vmware_all_pages : Test execution started..
+2025-04-10 07:24:14,510 : INFO : test_vmware_all_pages : Test execution started..
+2025-04-10 07:26:00,173 : INFO : test_vmware_all_pages : Test execution started..
+2025-04-10 07:28:29,770 : INFO : test_vmware_all_pages : Test execution started..
+2025-04-10 07:32:05,899 : INFO : test_vcenter_all_pages : Test execution started..
+2025-04-10 07:32:17,256 : ERROR : test_vcenter_all_pages : Cloud not found
+2025-04-10 07:33:53,643 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-10 07:37:28,254 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-10 07:39:08,336 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-10 07:39:50,483 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-10 07:41:02,938 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-10 07:42:27,934 : INFO : test_esxi_all_pages : Test execution started..
+2025-04-10 07:44:30,184 : INFO : test_custom_all_pages : Test execution started..
+2025-07-23 16:20:40,527 : INFO : test_add_cabinet_and_manage_panel : Test execution started..
+2025-07-23 16:22:12,713 : INFO : test_add_cabinet_and_manage_panel : Test execution started..
+2025-07-23 16:22:18,912 : INFO : test_add_cabinet_and_manage_panel : Cabinet Created successfully
+2025-07-23 16:22:30,857 : INFO : test_add_cabinet_and_manage_panel : Cabinet by search keyword is fetching succesfully
+2025-07-30 15:44:10,769 : INFO : test_page_load_time : Test execution started...
+2025-07-30 15:44:10,771 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/root/dashboard
+2025-07-30 15:44:25,268 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unityview/root/dashboard loaded in 14.496 seconds
+2025-07-30 15:45:27,613 : INFO : test_page_load_time : Test execution started...
+2025-07-30 15:45:27,613 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/root/dashboard
+2025-07-30 15:45:29,645 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unityview/root/dashboard loaded in 2.031 seconds
+2025-07-30 15:45:29,645 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/monitoring/configuration
+2025-07-30 15:45:31,709 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unityview/monitoring/configuration loaded in 2.064 seconds
+2025-07-30 15:45:31,710 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/activitylogs
+2025-07-30 15:45:33,811 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unityview/activitylogs loaded in 2.101 seconds
+2025-07-30 15:45:33,811 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/network
+2025-07-30 15:45:55,016 : ERROR : test_page_load_time : Timeout occurred for url: https://unity-alpha.unitedlayer.com/main#/unityview/network
+2025-07-30 15:45:55,016 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/pccloud/7afe670a-ca22-4732-9381-b1a6dd6183db/summary
+2025-07-30 15:45:57,042 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/pccloud/7afe670a-ca22-4732-9381-b1a6dd6183db/summary loaded in 2.026 seconds
+2025-07-30 15:45:57,043 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/publiccloud/azure/dashboard
+2025-07-30 15:46:27,060 : ERROR : test_page_load_time : Timeout occurred for url: https://unity-alpha.unitedlayer.com/main#/unitycloud/publiccloud/azure/dashboard
+2025-07-30 15:46:27,060 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/datacenter/e7752cb8-c424-4b06-96a0-2d5668a2e05f/cabinets
+2025-07-30 15:46:29,427 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/datacenter/e7752cb8-c424-4b06-96a0-2d5668a2e05f/cabinets loaded in 2.367 seconds
+2025-07-30 15:46:29,427 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/devices/switches
+2025-07-30 15:46:31,473 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/devices/switches loaded in 2.045 seconds
+2025-07-30 15:46:31,473 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/network-infrastructure
+2025-07-30 15:46:34,361 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/network-infrastructure loaded in 2.889 seconds
+2025-07-30 15:46:34,361 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/services/mesh
+2025-07-30 15:46:36,396 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/services/mesh loaded in 2.035 seconds
+2025-07-30 15:46:36,396 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/connect/vxc
+2025-07-30 15:46:38,417 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/connect/vxc loaded in 2.021 seconds
+2025-07-30 15:46:38,417 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/services/aiml/summary
+2025-07-30 15:46:40,459 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/services/aiml/summary loaded in 2.041 seconds
+2025-07-30 15:46:40,459 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/services/orchestration/tasks
+2025-07-30 15:47:01,530 : ERROR : test_page_load_time : Timeout occurred for url: https://unity-alpha.unitedlayer.com/main#/services/orchestration/tasks
+2025-07-30 15:47:01,530 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/services/catalog/all
+2025-07-30 15:47:31,549 : ERROR : test_page_load_time : Timeout occurred for url: https://unity-alpha.unitedlayer.com/main#/services/catalog/all
+2025-07-30 15:47:31,549 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/services/greeenIT/usage
+2025-07-30 15:47:33,599 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/services/greeenIT/usage loaded in 2.050 seconds
+2025-07-30 15:47:33,599 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/cost-analysis/datacenter/summary
+2025-07-30 15:47:35,638 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/cost-analysis/datacenter/summary loaded in 2.038 seconds
+2025-07-30 15:47:35,638 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/cost-analysis/cost-calculator
+2025-07-30 15:47:37,700 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/cost-analysis/cost-calculator loaded in 2.062 seconds
+2025-07-30 15:47:37,700 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/support/ticketmgmt/5b7add42-40bb-4f98-a1f5-cada4392bf90/dynamics-crm-tickets
+2025-07-30 15:47:40,565 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/support/ticketmgmt/5b7add42-40bb-4f98-a1f5-cada4392bf90/dynamics-crm-tickets loaded in 2.865 seconds
+2025-07-30 15:47:40,565 : INFO : test_page_load_time : Test execution completed.
+2025-07-30 21:08:16,971 : INFO : test_page_load_time : Test execution started...
+2025-07-30 21:08:16,972 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/root/dashboard
+2025-07-30 21:08:19,012 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unityview/root/dashboard loaded in 2.039 seconds
+2025-07-30 21:08:19,012 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/monitoring/configuration
+2025-07-30 21:08:21,097 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unityview/monitoring/configuration loaded in 2.085 seconds
+2025-07-30 21:08:21,097 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/activitylogs
+2025-07-30 21:08:23,168 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unityview/activitylogs loaded in 2.071 seconds
+2025-07-30 21:08:23,168 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unityview/network
+2025-07-30 21:08:44,578 : ERROR : test_page_load_time : Timeout occurred for url: https://unity-alpha.unitedlayer.com/main#/unityview/network
+2025-07-30 21:08:44,578 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/pccloud/7afe670a-ca22-4732-9381-b1a6dd6183db/summary
+2025-07-30 21:08:46,664 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/pccloud/7afe670a-ca22-4732-9381-b1a6dd6183db/summary loaded in 2.086 seconds
+2025-07-30 21:08:46,676 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/publiccloud/azure/dashboard
+2025-07-30 21:09:16,702 : ERROR : test_page_load_time : Timeout occurred for url: https://unity-alpha.unitedlayer.com/main#/unitycloud/publiccloud/azure/dashboard
+2025-07-30 21:09:16,703 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/datacenter/e7752cb8-c424-4b06-96a0-2d5668a2e05f/cabinets
+2025-07-30 21:09:19,047 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/datacenter/e7752cb8-c424-4b06-96a0-2d5668a2e05f/cabinets loaded in 2.345 seconds
+2025-07-30 21:09:19,047 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/devices/switches
+2025-07-30 21:09:21,114 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/devices/switches loaded in 2.066 seconds
+2025-07-30 21:09:21,114 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/network-infrastructure
+2025-07-30 21:09:23,192 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/network-infrastructure loaded in 2.079 seconds
+2025-07-30 21:09:23,192 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/services/mesh
+2025-07-30 21:09:25,290 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/services/mesh loaded in 2.098 seconds
+2025-07-30 21:09:25,290 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/unitycloud/connect/vxc
+2025-07-30 21:09:27,331 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/unitycloud/connect/vxc loaded in 2.041 seconds
+2025-07-30 21:09:27,331 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/services/aiml/summary
+2025-07-30 21:09:29,387 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/services/aiml/summary loaded in 2.056 seconds
+2025-07-30 21:09:29,387 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/services/orchestration/tasks
+2025-07-30 21:09:50,526 : ERROR : test_page_load_time : Timeout occurred for url: https://unity-alpha.unitedlayer.com/main#/services/orchestration/tasks
+2025-07-30 21:09:50,526 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/services/catalog/all
+2025-07-30 21:10:20,559 : ERROR : test_page_load_time : Timeout occurred for url: https://unity-alpha.unitedlayer.com/main#/services/catalog/all
+2025-07-30 21:10:20,559 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/services/greeenIT/usage
+2025-07-30 21:10:22,617 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/services/greeenIT/usage loaded in 2.059 seconds
+2025-07-30 21:10:22,617 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/cost-analysis/datacenter/summary
+2025-07-30 21:10:24,667 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/cost-analysis/datacenter/summary loaded in 2.050 seconds
+2025-07-30 21:10:24,667 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/cost-analysis/cost-calculator
+2025-07-30 21:10:26,752 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/cost-analysis/cost-calculator loaded in 2.085 seconds
+2025-07-30 21:10:26,752 : INFO : test_page_load_time : Loading URL: https://unity-alpha.unitedlayer.com/main#/support/ticketmgmt/5b7add42-40bb-4f98-a1f5-cada4392bf90/dynamics-crm-tickets
+2025-07-30 21:10:29,151 : INFO : test_page_load_time : Page https://unity-alpha.unitedlayer.com/main#/support/ticketmgmt/5b7add42-40bb-4f98-a1f5-cada4392bf90/dynamics-crm-tickets loaded in 2.399 seconds
+2025-07-30 21:10:29,151 : INFO : test_page_load_time : Test execution completed.
