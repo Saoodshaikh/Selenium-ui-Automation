@@ -333,12 +333,7 @@ class TestPublicCloudPage(BaseTest):
         public_cloud.wait_for_element_visible(public_cloud.close_schedule_history, 10)
         public_cloud.click_close_schedule_history()
         public_cloud.click_azure_update_credentials()
-        public_cloud.enter_azure_update_credential(
-            client_id="3cbae49b-f158-4343-8d14-ec514dcfa4a7",
-            tenants_id="d5f609ef-b8ac-4047-a41f-4efa1cbb5bc8",
-            secret_key="DTi8Q~Dc1vnpra6tWtDh-Ism7hy2aacroPBRbbAl"
-        )
-
+        
         public_cloud.click_submit_button()
 
         assert public_cloud.verify_success_message().is_displayed(), "Invalid Credential , Please put the correct crdentials"
