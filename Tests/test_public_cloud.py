@@ -344,11 +344,7 @@ class TestPublicCloudPage(BaseTest):
         except (StaleElementReferenceException, ElementClickInterceptedException):
             public_cloud.click_configure_monitoring()
         public_cloud.wait_for_element_visible(public_cloud.client_secret, 15)
-        public_cloud.enter_azure_update_credential(
-            client_id="3cbae49b-f158-4343-8d14-ec514dcfa4a7",
-            tenants_id="d5f609ef-b8ac-4047-a41f-4efa1cbb5bc8",
-            secret_key="DTi8Q~Dc1vnpra6tWtDh-Ism7hy2aacroPBRbbAl"
-        )
+        
         public_cloud.select_collector()
         action = ActionChains(self.driver)
         action.send_keys(Keys.ARROW_DOWN)
